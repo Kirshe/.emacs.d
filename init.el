@@ -260,5 +260,11 @@
 (use-package treesit-fold
   :ensure t)
 
+(use-package magit-gh
+  :ensure nil
+  :load-path "~/codebase/magit-gh"
+  :after magit
+  :demand t)
+
 ;; To be run
 ;; (mapc #'treesit-install-language-grammar (mapcar #'car treesit-language-source-alist))
